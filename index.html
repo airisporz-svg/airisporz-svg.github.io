@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>AIRIS Arcade – 4 Wochen gratis testen</title>
-<meta name="description" content="AIRIS Health Gaming Köln: 4 Wochen gratis testen. Spielerisch mit Charakter und Mini-Games oder ganz klassisch anmelden. Bei Körperformen Köln-Porz.">
+<meta name="description" content="AIRIS Health Gaming Köln: die Gaming-Station, an der du mit dem ganzen Körper spielst. 4 Wochen gratis testen bei Körperformen Köln-Porz.">
 <meta property="og:title" content="AIRIS Arcade – Press Start">
 <meta property="og:description" content="4 Wochen AIRIS gratis testen in Köln-Porz.">
 <meta property="og:image" content="https://airisporz-svg.github.io/assets/airis-social.jpg">
@@ -226,6 +226,19 @@ a.tel { color: var(--fg); font-weight: 600; }
 
 /* serious mode */
 .serious-mode .bgfx .blob, .serious-mode #fx { display: none; }
+.hero-media { margin: 0; } .hero-media img { display: block; width: 100%; height: auto; max-height: 62vh; object-fit: cover; border-radius: var(--r); border: 1px solid var(--line); box-shadow: var(--card-shadow), var(--glow); }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 6px; }
+.fact { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 8px; display: grid; gap: 2px; text-align: center; min-width: 0; }
+.fact b { font-family: var(--display); font-size: 17px; color: var(--accent-strong); line-height: 1.2; } .fact span { font-size: 12.5px; color: var(--muted); line-height: 1.3; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .duo img { width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); display: block; }
+h2.sec { margin: 14px 0 0; font-size: 1.35rem; }
+.faq { display: grid; gap: 8px; } .faq details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.faq summary { font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 10px; } .faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--mono); color: var(--accent-strong); } .faq details[open] summary::after { content: "–"; } .faq p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+.lvl2 { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: center; font-family: var(--pixel); font-size: 9px; color: var(--accent-strong); }
+.lvl2 .bar { height: 8px; background: var(--panel2); border: 1px solid var(--line); border-radius: 99px; overflow: hidden; } .lvl2 .bar i { display: block; height: 100%; width: 50%; background: var(--accent); transition: width .4s var(--ease); }
+.plstep { display: grid; gap: var(--gap); } .consent small { color: var(--muted); }
+.plain .radios label { overflow-wrap: normal; }
 .plain h2 { font-style: normal; text-transform: none; font-family: var(--body); font-weight: 600; font-size: 1.7rem; }
 footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; margin-top: auto; padding-top: 8px; } footer a { color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
@@ -249,38 +262,68 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
   <section class="screen on" id="s-start" aria-labelledby="h-start">
     <div class="kicker">Neu in Köln-Porz · Health Gaming</div>
     <h1 id="h-start">Level up.<em>In echt.</em></h1>
-    <p>Die AIRIS ist eine Gaming-Station, an der du mit dem ganzen Körper spielst. <strong>Teste sie 4 Wochen gratis</strong> bei Körperformen Köln-Porz. Kein Abo, endet automatisch.</p>
+    <p>Die AIRIS ist eine Gaming-Station, an der du mit dem ganzen Körper spielst. <strong>Teste sie 4 Wochen gratis</strong> bei Körperformen Köln-Porz.</p>
+    <figure class="hero-media" id="hero-media"><img src="assets/airis-hero.jpg" alt="Eine Spielerin weicht an der AIRIS seitlich aus, vor ihr der Bildschirm mit dem Spiel" width="1080" height="1350" onerror="this.closest('figure').hidden=true"></figure>
     <div class="choice">
-      <button class="btn glow" data-go="menu" id="go-play">🎮 Spielerisch starten</button>
-      <button class="serious" data-go="plain" id="go-plain"><b>Einfach anmelden →</b><span>Ohne Spiele, in einer Minute. Wir rufen Sie an.</span></button>
+      <button class="btn glow" data-go="plain" id="go-plain">Platz sichern – 4 Wochen gratis</button>
+      <button class="serious" data-go="menu" id="go-play"><b>🎮 Erst aufwärmen →</b><span>Drei Mini-Spiele am Handy, danach anmelden.</span></button>
     </div>
-    <div class="trust"><span>✓ Kostenlos</span><span>✓ Kein Abo</span><span>✓ Rückruf in 24 h</span><span>📍 Zum Alten Paulshof 1–3</span></div>
+    <div class="trust"><span>✓ Kostenlos</span><span>✓ Rückruf in 24 h</span><span>📍 Zum Alten Paulshof 1–3</span></div>
+
+    <div class="facts">
+      <div class="fact"><b>100+</b><span>Spiele und Übungen</span></div>
+      <div class="fact"><b>Jedes Alter</b><span>von Einsteiger bis Profi</span></div>
+      <div class="fact"><b>Kein Gamer?</b><span>Egal, macht trotzdem Spaß</span></div>
+    </div>
+
+    <div class="duo"><img src="assets/airis-gruppe.jpg" alt="Drei Leute spielen gleichzeitig an drei AIRIS-Stationen" loading="lazy" width="900" height="600"><img src="assets/airis-spass.jpg" alt="Eine Spielerin liegt lachend auf der Matte" loading="lazy" width="900" height="600"></div>
+
+    <h2 class="sec">So läuft's</h2>
+    <ol class="timeline"><li><b>1</b><span><strong>Eintragen</strong> – Vorname und Nummer, dauert eine Minute.</span></li><li><b>2</b><span><strong>Rückruf</strong> – wir melden uns innerhalb von 24 Stunden und machen einen Termin.</span></li><li><b>3</b><span><strong>Spielen</strong> – du testest die AIRIS 4 Wochen kostenlos im Studio.</span></li></ol>
+
+    <h2 class="sec">Häufige Fragen</h2>
+    <div class="faq">
+      <details><summary>Muss ich Gamer sein?</summary><p>Nein. Du steuerst die Spiele mit deinem Körper, nicht mit einem Controller. Das klappt ohne Vorkenntnisse, in jedem Alter.</p></details>
+      <details><summary>Was kostet der Test?</summary><p>Die 4 Wochen sind für dich kostenlos.</p></details>
+      <!-- TODO nach Freigabe durch Marcel: <details><summary>Was passiert nach den 4 Wochen?</summary><p>…</p></details> -->
+      <details><summary>Was ziehe ich an?</summary><p>Bequeme Sportsachen. Alles Weitere besprechen wir beim Rückruf.</p></details>
+      <details><summary>Wo finde ich euch?</summary><p>Bei Körperformen Köln-Porz, Zum Alten Paulshof 1–3, 51147 Köln. <a href="https://www.google.com/maps/search/?api=1&amp;query=Zum+Alten+Paulshof+1-3+51147+K%C3%B6ln" target="_blank" rel="noopener">Route planen</a></p></details>
+    </div>
+
+    <div class="card studio"><p><strong>Körperformen Köln-Porz</strong><br>Zum Alten Paulshof 1–3, 51147 Köln<br>Telefon <a class="tel" href="tel:+4922031864763">02203 1864763</a></p></div>
+    <button class="btn" data-go="plain">Platz sichern</button>
   </section>
 
   <!-- ========== PLAIN (serious) FORM ========== -->
   <section class="screen plain" id="s-plain" aria-labelledby="h-plain">
-    <h2 id="h-plain">Kostenlosen Test anfragen</h2>
-    <p>Tragen Sie sich ein, wir rufen Sie innerhalb von 24 Stunden an und vereinbaren Ihren Termin. Lieber direkt? <a class="tel" href="tel:+4922031864763">02203 1864763</a></p>
-    <div class="field"><label for="p-name">Vorname</label><input type="text" id="p-name" autocomplete="given-name"></div>
-    <div class="field"><label for="p-tel">Telefonnummer</label><input type="tel" id="p-tel" autocomplete="tel" inputmode="tel"><span class="help">Nur für den Rückruf zur Terminvereinbarung.</span></div>
-    <div class="field"><span style="font-weight:600">Wann passt es Ihnen am besten?</span><div class="radios" id="p-zeit"></div></div>
-    <div class="field"><span style="font-weight:600">Welche Tage passen?</span><div class="radios" id="p-tage"></div></div>
-    <div class="field"><span style="font-weight:600">Wie dürfen wir Sie kontaktieren?</span><div class="radios" id="p-kontakt"></div></div>
-    <div class="field"><span style="font-weight:600">Kommen Sie allein? <small style="font-weight:400;color:var(--muted)">(optional)</small></span><div class="radios" id="p-beg"></div></div>
-    <div class="field"><span style="font-weight:600">Altersgruppe <small style="font-weight:400;color:var(--muted)">(optional)</small></span><div class="radios" id="p-alter"></div></div>
-    <div class="field" id="p-src-field"><span style="font-weight:600">Wie haben Sie von uns erfahren? <small style="font-weight:400;color:var(--muted)">(optional)</small></span><div class="radios" id="p-src"></div></div>
-    <div class="hp" aria-hidden="true"><label>Firma <input type="text" id="p-hp" tabindex="-1" autocomplete="off"></label></div>
-    <label class="consent"><input type="checkbox" id="p-consent"><span>Ich bin einverstanden, dass Körperformen Köln-Porz mich unter dieser Nummer anruft oder per WhatsApp kontaktiert, um einen kostenlosen AIRIS-Testtermin zu vereinbaren. Ich bin mindestens 18 Jahre alt. Die Angaben werden nur dafür genutzt und gelöscht, wenn kein Vertrag zustande kommt. Widerruf jederzeit. <a href="datenschutz.html">Datenschutzerklärung</a></span></label>
-    <div class="err" id="p-err" aria-live="polite"></div>
-    <button class="btn plain" id="p-send">Kostenlos anmelden</button>
-    <div class="secure">🔒 Ihre Daten werden verschlüsselt übertragen und nicht weitergegeben.</div>
-    <button class="link" data-go="start">Zurück</button>
+    <div class="lvl2" aria-hidden="true"><span id="pl-lvl">Level 1 / 2</span><div class="bar"><i id="pl-bar"></i></div></div>
+    <h2 id="h-plain">Kostenlosen Test sichern</h2>
+    <p>Trag dich ein, wir rufen dich innerhalb von 24 Stunden an. Lieber direkt? <a class="tel" href="tel:+4922031864763">02203 1864763</a></p>
+    <div id="pl-1" class="plstep">
+      <div class="field"><label for="p-name">Vorname</label><input type="text" id="p-name" autocomplete="given-name" maxlength="40"></div>
+      <div class="field"><label for="p-tel">Telefonnummer</label><input type="tel" id="p-tel" autocomplete="tel" inputmode="tel"><span class="help">Nur für den Rückruf zur Terminvereinbarung.</span></div>
+      <div class="field"><span style="font-weight:600">Wie sollen wir uns melden?</span><div class="radios" id="p-kontakt"></div></div>
+      <div class="err" id="p-err1" aria-live="polite"></div>
+      <button class="btn plain" id="p-next">Weiter</button>
+    </div>
+    <div id="pl-2" class="plstep" hidden>
+      <div class="field"><span style="font-weight:600">Wann erreichen wir dich am besten?</span><div class="radios" id="p-zeit"></div></div>
+      <label class="consent"><input type="checkbox" id="p-beg"><span>Ich bringe jemanden mit <small>(optional)</small></span></label>
+      <div class="hp" aria-hidden="true"><label>Firma <input type="text" id="p-hp" tabindex="-1" autocomplete="off"></label></div>
+      <label class="consent"><input type="checkbox" id="p-consent"><span>Ich bin einverstanden, dass Körperformen Köln-Porz mich unter dieser Nummer anruft oder per WhatsApp schreibt, um einen kostenlosen AIRIS-Testtermin zu vereinbaren. Ich bin mindestens 18 Jahre alt. Widerruf jederzeit. <a href="datenschutz.html">Datenschutzerklärung</a></span></label>
+      <div class="err" id="p-err" aria-live="polite"></div>
+      <button class="btn plain" id="p-send">Platz sichern</button>
+      <div class="secure">🔒 Verschlüsselt übertragen, keine Weitergabe zu Werbezwecken.</div>
+      <button class="link" id="p-back">Zurück</button>
+    </div>
+    <button class="link" data-go="start">Zur Startseite</button>
   </section>
 
   <section class="screen plain" id="s-thanks" aria-labelledby="h-thanks">
-    <h2 id="h-thanks">Vielen Dank, <span id="t-name"></span>!</h2>
-    <p>Ihre Anfrage ist angekommen. Wir rufen Sie innerhalb von 24 Stunden an und vereinbaren Ihren kostenlosen Testtermin.</p>
-    <ol class="timeline"><li><b>1</b><span>Wir melden uns innerhalb von 24 Stunden.</span></li><li><b>2</b><span>Gemeinsam finden wir einen Termin.</span></li><li><b>3</b><span>Sie kommen vorbei und testen die AIRIS 4 Wochen kostenlos.</span></li></ol>
+    <div class="kicker" style="text-align:center">Level geschafft</div>
+    <h2 id="h-thanks">Danke, <span id="t-name"></span>! Dein Platz ist reserviert.</h2>
+    <p>Wir rufen dich innerhalb von 24 Stunden an und machen deinen Testtermin aus.</p>
+    <ol class="timeline"><li><b>1</b><span>Wir melden uns innerhalb von 24 Stunden.</span></li><li><b>2</b><span>Gemeinsam finden wir einen Termin.</span></li><li><b>3</b><span>Du kommst vorbei und testest die AIRIS 4 Wochen kostenlos.</span></li></ol>
     <div class="card"><p><strong>Körperformen Köln-Porz</strong><br>Zum Alten Paulshof 1–3, 51147 Köln<br>Telefon <a class="tel" href="tel:+4922031864763">02203 1864763</a></p></div>
     <div class="note" id="t-demo" hidden>Demo-Modus: Das Formular ist noch nicht verbunden, es wurde nichts gesendet.</div>
     <button class="link" data-go="start">Zur Startseite</button>
@@ -295,7 +338,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
     <div class="daily" id="daily"><div class="q" id="daily-q">Tagesquest</div><span class="done" id="daily-done"></span><div class="s" id="daily-s"></div></div>
     <div class="games" id="games"></div>
     <div class="card board" id="board" aria-labelledby="board-h"></div>
-    <div class="cta"><div class="kicker">🎁 Belohnung</div><p style="color:var(--fg)">4 Wochen AIRIS gratis testen. Kein Abo, endet automatisch.</p><button class="btn alt" data-go="lead1">Spielstand speichern & Test sichern</button></div>
+    <div class="cta"><div class="kicker">🎁 Belohnung</div><p style="color:var(--fg)">4 Wochen AIRIS gratis testen.</p><button class="btn alt" data-go="lead1">Spielstand speichern & Test sichern</button></div>
   </section>
 
   <!-- ========== EDITOR ========== -->
@@ -303,7 +346,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
     <div class="kicker">Charakter-Editor</div>
     <h2 id="h-editor">Bau dir deinen Player</h2>
     <div class="edstage" id="edstage"><div class="tools"><button id="ed-undo" aria-label="Rückgängig">↶ Zurück</button><button id="dice" aria-label="Zufälliger Look">🎲 Zufall</button></div><canvas id="ed-av" width="16" height="16" aria-label="Vorschau deines Charakters, tippen zum Posen"></canvas><div class="plate"></div><div class="nm" id="ed-nm">PLAYER 1</div><div class="cl" id="ed-cl">Klasse wählen</div></div>
-    <div class="field"><label for="in-name">Spielername (dein Vorname)</label><input type="text" id="in-name" maxlength="18" autocomplete="given-name" placeholder="z. B. Semih"></div>
+    <div class="field"><label for="in-name">Spielername (dein Vorname)</label><input type="text" id="in-name" maxlength="18" autocomplete="given-name" placeholder="z. B. Alex"></div>
     <div class="tabs" role="tablist" id="ed-tabs"></div>
     <div class="swatches" id="ed-sw" role="group" aria-label="Optionen"></div>
     <h3 style="margin-top:6px">Klasse</h3>
@@ -357,7 +400,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
     <div><span class="badge" id="r-badge"></span></div>
     <div class="daily" id="r-quest" hidden><div class="q">✅ Tagesquest geschafft!</div><span class="done">+300 XP</span></div>
     <div class="card board" id="r-board"></div>
-    <div class="cta" id="r-cta"><div class="kicker">🏆 Erfolg freigeschaltet</div><h2>4 Wochen AIRIS gratis</h2><p>Speicher deinen Spielstand und sicher dir den Test in echt. Kein Abo.</p><button class="btn glow" data-go="lead1">Spielstand speichern</button></div>
+    <div class="cta" id="r-cta"><div class="kicker">🏆 Erfolg freigeschaltet</div><h2>4 Wochen AIRIS gratis</h2><p>Speicher deinen Spielstand und sicher dir den Test in echt.</p><button class="btn glow" data-go="lead1">Spielstand speichern</button></div>
     <div class="row2"><button class="btn alt" id="r-again">↻ Nochmal</button><button class="btn alt" data-go="menu">Andere Games</button></div>
     <button class="btn alt" id="r-share">Ergebnis teilen</button>
     <p id="share-msg" class="hint" aria-live="polite"></p>
@@ -365,12 +408,12 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
 
   <!-- ========== LEAD (game path) ========== -->
   <section class="screen" id="s-lead1" aria-labelledby="h-lead1">
-    <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
     <div class="ask"><canvas id="l1-av" width="16" height="16" aria-hidden="true"></canvas><div class="bubble" id="l1-say">Wann bist du am liebsten online?</div></div>
     <h2 id="h-lead1">Dein Zeitfenster</h2>
     <div class="opts stagger" id="times"></div>
-    <h3 class="sub">Welche Tage?</h3>
-    <div class="chips" id="days" role="group" aria-label="Welche Tage"></div>
+    <h3 class="sub" hidden>Welche Tage?</h3>
+    <div class="chips" id="days" role="group" aria-label="Welche Tage" hidden></div>
     <button class="btn" id="l1-next" disabled>Weiter</button>
     <button class="link" data-go="menu">Zurück zur Arcade</button>
   </section>
@@ -385,7 +428,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
     <button class="link" data-go="lead1">Zurück</button>
   </section>
   <section class="screen" id="s-lead3" aria-labelledby="h-lead3">
-    <div class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+    <div class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
     <div class="ask"><canvas id="l3-av" width="16" height="16" aria-hidden="true"></canvas><div class="bubble">Unter welcher Nummer dürfen wir dich anrufen?</div></div>
     <h2 id="h-lead3">Dein Multiplayer-Code</h2>
     <div class="field"><label for="in-tel">Telefonnummer</label><input type="tel" id="in-tel" autocomplete="tel" inputmode="tel" placeholder="0170 1234567"><span class="help">Nur für den Rückruf zur Terminvereinbarung, für nichts anderes.</span></div>
@@ -395,18 +438,18 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
     <div class="hp" aria-hidden="true"><label>Firma <input type="text" id="in-hp" tabindex="-1" autocomplete="off"></label></div>
     <div class="err" id="err-tel" aria-live="polite"></div>
     <button class="btn glow" id="l3-next">Loot öffnen 🎁</button>
-    <button class="link" data-go="lead2">Zurück</button>
+    <button class="link" data-go="lead1">Zurück</button>
   </section>
   <section class="screen" id="s-lead4" aria-labelledby="h-lead4">
-    <div class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+    <div class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
     <div class="ask"><canvas id="l4-av" width="16" height="16" aria-hidden="true"></canvas><div class="bubble">Loot gefunden: <strong>4 Wochen AIRIS gratis!</strong> Kurz checken und speichern.</div></div>
     <h2 id="h-lead4">Spielstand speichern?</h2>
     <p>Mit dem Speichern <strong>meldest du dich zum kostenlosen 4-Wochen-Test an</strong>. Das schickst du uns:</p>
     <div class="card summary" id="summary"></div>
-    <label class="consent"><input type="checkbox" id="consent"><span>Ich bin einverstanden, dass Körperformen Köln-Porz mich unter dieser Nummer anruft oder per WhatsApp kontaktiert, um einen kostenlosen AIRIS-Testtermin zu vereinbaren. Ich bin mindestens 18 Jahre alt. Die Angaben werden nur dafür genutzt und gelöscht, wenn kein Vertrag zustande kommt. Widerruf jederzeit. <a href="datenschutz.html">Datenschutzerklärung</a></span></label>
+    <label class="consent"><input type="checkbox" id="consent"><span>Ich bin einverstanden, dass Körperformen Köln-Porz mich unter dieser Nummer anruft oder per WhatsApp kontaktiert, um einen kostenlosen AIRIS-Testtermin zu vereinbaren. Ich bin mindestens 18 Jahre alt. Widerruf jederzeit. <a href="datenschutz.html">Datenschutzerklärung</a></span></label>
     <div class="err" id="err-save" aria-live="polite"></div>
     <button class="btn glow" id="save" disabled>Spielstand speichern & anmelden</button>
-    <div class="secure">🔒 Verschlüsselt übertragen, keine Weitergabe.</div>
+    <div class="secure">🔒 Verschlüsselt übertragen, keine Weitergabe zu Werbezwecken.</div>
   </section>
 
   <!-- ========== DONE ========== -->
@@ -586,7 +629,7 @@ const FORM = {
   function renderMenu() {
     $('menu-create').textContent = charDone() ? '🎨 Charakter bearbeiten' : '🎨 Charakter erstellen';
     const n = player.name; const g = GAMES[featured][1];
-    const lines = charDone() ? [`Hi ${n}! Heute gibt's bei „${g}“ doppelte XP.`, `${n}, schlägst du heute den BYTE-BOT?`, `Tagesquest wartet, ${n}. Los geht's!`] : ['Hi! Bau dir zuerst deinen Charakter, dann geht’s los.'];
+    const lines = charDone() ? [`Hi ${n}! Heute gibt's bei „${g}“ doppelte XP.`, `${n}, schlägst du heute den BYTE-BOT?`, `Tagesquest wartet, ${n}. Los geht's!`] : ['Hi! Such dir ein Spiel aus – oder bau dir zuerst deinen Charakter.'];
     $('menu-bubble').textContent = lines[frameN % lines.length];
     $('daily-q').textContent = '🎯 Tagesquest: ' + quest[2]; $('daily-done').textContent = questDone() ? '✓ ERLEDIGT' : '+300 XP'; $('daily-s').textContent = 'Neue Quest und neues Spiel des Tages jeden Tag um Mitternacht.';
     $('games').replaceChildren(...Object.entries(GAMES).map(([k, [ico, t, sub]]) => { const b = document.createElement('button'); b.className = 'game' + (k === featured ? ' featured' : ''); b.dataset.game = k; const i = document.createElement('span'); i.className = 'ico'; i.textContent = ico; const tb = document.createElement('b'); tb.textContent = t; const s = document.createElement('small'); s.textContent = sub; b.append(i, tb, s); if (k === featured) { const tg = document.createElement('span'); tg.className = 'tag hot'; tg.textContent = '2× XP'; b.append(tg); } else if (best[k] !== undefined) { const tg = document.createElement('span'); tg.className = 'tag best'; tg.textContent = 'BEST ' + best[k]; b.append(tg); } b.addEventListener('click', () => startGame(k)); return b; }));
@@ -622,7 +665,7 @@ const FORM = {
 
   /* ===================== GAMES ===================== */
   let lastGame = null, lastShare = '';
-  function startGame(k) { if (!charDone() && k !== 'quiz') { afterEditor = k; toast('ERST CHARAKTER BAUEN!'); show('editor'); return; } lastGame = k; ({ reaction: startReaction, dodge: startDodge, simon: startSimon, quiz: startQuiz })[k](); }
+  function startGame(k) { lastGame = k; ({ reaction: startReaction, dodge: startDodge, simon: startSimon, quiz: startQuiz })[k](); }
   function quitGames() { if (re) { clearTimeout(re.to); re = null; pads.forEach(p => p.classList.remove('lit', 'gold')); } dg = null; si = null; }
   document.querySelectorAll('[data-quit]').forEach(b => b.addEventListener('click', () => { quitGames(); show('menu'); }));
   const record = (g, v) => { const old = best[g]; if (old === undefined || v > old) { best[g] = v; store.set('best', best); return old !== undefined; } return false; };
@@ -731,11 +774,11 @@ const FORM = {
     box.replaceChildren(...list.map(([e, t, sub]) => { const b = document.createElement('button'); b.className = 'opt'; b.setAttribute('aria-pressed', String(player[key] === sub)); const s = document.createElement('span'); s.className = 'e'; s.textContent = e; const d = document.createElement('span'); d.textContent = t; const sm = document.createElement('small'); sm.textContent = sub; d.append(sm); b.append(s, d); b.addEventListener('click', () => { player[key] = sub; [...box.children].forEach(c => c.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true'); $(nextId).disabled = false; beep(700); const [x, y] = centerOf(b); burst(x, y, null, 10, 3); if (sayId) { $(sayId).textContent = `${t}? Perfekt, ${player.name}!`; setMood(sayId.replace('-say', '-av'), 'cheer', 700); } }); return b; }));
     $(nextId).disabled = !player[key];
   }
-  const l1ok = () => { $('l1-next').disabled = !(player.zeit && player.tage); };
+  const l1ok = () => { $('l1-next').disabled = !player.zeit; };
   function buildTimes() { $('l1-say').textContent = `${player.name || 'Hey'}, wann bist du am liebsten online?`; optList('times', TIMES, 'zeit', 'l1-next', 'l1-say'); chips('days', ['Unter der Woche', 'Am Wochenende', 'Egal'], player, 'tage', l1ok); l1ok(); $('times').addEventListener('click', l1ok); }
   function buildBeg() { optList('beg', BEG, 'begleitung', 'l2-next'); chips('ages', ['18–29', '30–44', '45–59', '60+'], player, 'alter'); }
   function buildL3() { if (!player.kontakt) player.kontakt = 'Anruf'; chips('contact', ['Anruf', 'WhatsApp', 'Egal'], player, 'kontakt', () => {}); $('src-field').hidden = !!autoSrc; if (!autoSrc) chips('srcs', SRC_OPTS, player, 'quelle'); }
-  $('l1-next').addEventListener('click', (e) => { addXP(100, e.target); show('lead2'); });
+  $('l1-next').addEventListener('click', (e) => { addXP(100, e.target); show('lead3'); });
   $('l2-next').addEventListener('click', (e) => { addXP(100, e.target); show('lead3'); });
   const telOk = (v) => { const d = v.replace(/[^\d]/g, ''); return /^[+\d][\d\s()\/-]{5,}$/.test(v) && d.length >= 6 && d.length <= 16; };
   const fmtTel = (v) => v.replace(/[^\d+\s()\/-]/g, '');
@@ -746,7 +789,7 @@ const FORM = {
     setTimeout(() => { const [x, y] = centerOf($('l4-av')); burst(x, y, css('--gold'), 30, 6); setMood('l4-av', 'jump', 1200); jingle([392, 523, 659, 784]); }, 400);
   });
   function buildSummary() {
-    const rows = [['Vorname', player.name, 'editor'], ['Telefon', player.tel, 'lead3'], ['Kontakt per', player.kontakt, 'lead3'], ['Wann', [player.tage, player.zeit].filter(Boolean).join(', '), 'lead1'], ['Begleitung', player.begleitung, 'lead2'], ['Alter', player.alter, 'lead2'], ['Klasse', player.klasse, 'editor']];
+    const rows = [['Vorname', player.name, 'editor'], ['Telefon', player.tel, 'lead3'], ['Kontakt per', player.kontakt, 'lead3'], ['Wann', [player.tage, player.zeit].filter(Boolean).join(', '), 'lead1'], ['Klasse', player.klasse, 'editor']];
     $('summary').replaceChildren(...rows.map(([a, b, go]) => { const d = document.createElement('div'); d.className = 'sr'; const s = document.createElement('span'); s.textContent = a; const v = document.createElement('b'); v.textContent = b || '–'; v.style.fontWeight = '500'; const ed = document.createElement('button'); ed.className = 'link'; ed.textContent = 'ändern'; ed.setAttribute('aria-label', a + ' ändern'); ed.addEventListener('click', () => { afterEditor = go === 'editor' ? 'lead4pre' : null; show(go); }); d.append(s, v, ed); return d; }));
   }
   $('consent').addEventListener('change', (e) => { $('save').disabled = !e.target.checked; if (e.target.checked) beep(880, .05); });
@@ -769,17 +812,26 @@ const FORM = {
   /* ===================== PLAIN (serious) FORM ===================== */
   const plain = { zeit: '', beg: '', tage: '', kontakt: 'Anruf', alter: '', src: '' };
   function radios(id, name, list, key) { $(id).replaceChildren(...list.map((t) => { const l = document.createElement('label'); const i = document.createElement('input'); i.type = 'radio'; i.name = name; i.value = t; i.checked = plain[key] === t; i.addEventListener('change', () => { plain[key] = t; }); l.append(i, document.createTextNode(t)); return l; })); }
-  function buildPlain() { radios('p-zeit', 'pzeit', ['Vormittag', 'Nachmittag', 'Abend', 'Egal'], 'zeit'); radios('p-tage', 'ptage', ['Unter der Woche', 'Am Wochenende', 'Egal'], 'tage'); radios('p-kontakt', 'pkontakt', ['Anruf', 'WhatsApp'], 'kontakt'); radios('p-beg', 'pbeg', ['Allein', 'Mit Begleitung'], 'beg'); radios('p-alter', 'palter', ['18–29', '30–44', '45–59', '60+'], 'alter'); $('p-src-field').hidden = !!autoSrc; if (!autoSrc) radios('p-src', 'psrc', ['Instagram', 'Facebook', 'TikTok', 'Freunde/Familie', 'Im Studio', 'Anderes'], 'src'); }
-  $('p-send').addEventListener('click', async () => {
+  function buildPlain() { radios('p-kontakt', 'pkontakt', ['Anruf', 'WhatsApp'], 'kontakt'); radios('p-zeit', 'pzeit', ['Vormittag', 'Nachmittag', 'Abend', 'Egal'], 'zeit'); plStep(1); }
+  function plStep(n) { $('pl-1').hidden = n !== 1; $('pl-2').hidden = n !== 2; $('pl-lvl').textContent = 'Level ' + n + ' / 2'; $('pl-bar').style.width = (n * 50) + '%'; }
+  $('p-name').addEventListener('input', () => $('p-name').removeAttribute('aria-invalid'));
+  $('p-tel').addEventListener('input', (e) => { e.target.value = fmtTel(e.target.value); e.target.removeAttribute('aria-invalid'); });
+  $('p-next').addEventListener('click', () => {
     const n = $('p-name').value.trim(), t = $('p-tel').value.trim(); const errs = [];
     $('p-name').toggleAttribute('aria-invalid', n.length < 2); $('p-tel').toggleAttribute('aria-invalid', !telOk(t));
-    if (n.length < 2) errs.push('Bitte geben Sie Ihren Vornamen ein.'); if (!telOk(t)) errs.push('Bitte geben Sie eine gültige Telefonnummer ein.'); if (!plain.zeit) errs.push('Bitte wählen Sie eine Tageszeit.'); if (!plain.tage) errs.push('Bitte wählen Sie, welche Tage passen.'); if (!$('p-consent').checked) errs.push('Bitte bestätigen Sie die Einwilligung.');
+    if (n.length < 2) errs.push('Bitte gib deinen Vornamen ein.'); if (!telOk(t)) errs.push('Bitte gib eine gültige Telefonnummer ein, z. B. 0170 1234567.');
+    $('p-err1').textContent = errs.join(' '); if (errs.length) return; plStep(2); beep(660, .05);
+  });
+  $('p-back').addEventListener('click', () => plStep(1));
+  $('p-send').addEventListener('click', async () => {
+    const n = $('p-name').value.trim(), t = $('p-tel').value.trim(); const errs = [];
+    if (!plain.zeit) errs.push('Bitte wähl eine Tageszeit.'); if (!$('p-consent').checked) errs.push('Bitte bestätige die Einwilligung.');
     if (errs.length) { $('p-err').textContent = errs.join(' '); return; }
     $('p-err').textContent = ''; $('p-send').disabled = true; $('p-send').textContent = 'Wird gesendet…';
-    try { const r = await submit({ vorname: n, telefon: t, wunschzeit: plain.zeit, begleitung: plain.beg || '–', klasse: '–', spiel: '–', score: '–', weg: 'Einfaches Formular', wunschtage: plain.tage, kontaktweg: plain.kontakt, altersgruppe: plain.alter || '–', quelle: plain.src, hp: $('p-hp').value }); $('t-demo').hidden = !r.demo; }
-    catch (e) { $('p-err').textContent = 'Das Senden hat nicht geklappt. Bitte rufen Sie uns an: 02203 1864763.'; $('p-send').disabled = false; $('p-send').textContent = 'Kostenlos anmelden'; return; }
-    $('p-send').textContent = 'Kostenlos anmelden'; $('p-send').disabled = false; $('p-name').value = ''; $('p-tel').value = ''; $('p-consent').checked = false;
-    $('t-name').textContent = n; show('thanks');
+    try { const r = await submit({ vorname: n, telefon: t, wunschzeit: plain.zeit, begleitung: $('p-beg').checked ? 'Mit Begleitung' : 'Allein', klasse: '–', spiel: '–', score: '–', weg: 'Einfaches Formular', wunschtage: '–', kontaktweg: plain.kontakt, altersgruppe: '–', quelle: '', hp: $('p-hp').value }); $('t-demo').hidden = !r.demo; }
+    catch (e) { $('p-err').textContent = 'Das Senden hat nicht geklappt. Ruf uns gern an: 02203 1864763.'; $('p-send').disabled = false; $('p-send').textContent = 'Platz sichern'; return; }
+    $('p-send').textContent = 'Platz sichern'; $('p-send').disabled = false; $('p-name').value = ''; $('p-tel').value = ''; $('p-consent').checked = false; $('p-beg').checked = false;
+    $('t-name').textContent = n; show('thanks'); setTimeout(() => { try { confetti(); jingle([523, 659, 784, 1047], 110); } catch (e) {} }, 250);
   });
 
   /* ===================== PLAYER CARD ===================== */

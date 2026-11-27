@@ -1,0 +1,34 @@
+# AIRIS-Vorrat für Metricool
+
+Aus Content_Paket_KW46-49. Rhythmus: So, Di, Do um 18:30, abwechselnd Grafik und Video. Jeden Sonntag werden die drei nächsten offenen Einträge als Entwurf (draft) in Metricool angelegt; Semih gibt sie frei. Captions: CAPTIONS.md (gleiche Idee) bzw. passend neu schreiben, keine Gesundheitsversprechen, keine Fitnessstudio-Vergleiche, keine Challenges für Kunden.
+
+Netzwerke: Grafiken auf Instagram, Facebook, TikTok (JPG). Videos auf Instagram (Reel), Facebook (Reel), TikTok, YouTube (Short).
+
+| Status | Termin | Datei(en) | Thema |
+|---|---|---|---|
+| Entwurf | So 29.11. | R7_Winter_1–4.jpg | This or That: Winter-Edition |
+| Entwurf | Di 01.12. | 1A_Arcade.mp4 | Arcade, Bots gewinnen |
+| Entwurf | Do 03.12. | B3_NPC.jpg | NPC vs. Main Character |
+| offen | So | K1_1–6.jpg | Welche Klasse bist du? |
+| offen | Di | 2A_Charakter_ScreenRecording.mp4 | Charakter-Editor eskaliert |
+| offen | Do | B1_1.jpg | Game Over? Continue! |
+| offen | So | K3_1–5.jpg | This or That: Köln-Edition |
+| offen | Di | 3A_Anmeldung_ScreenRecording.mp4 | Anmeldung in einer Minute |
+| offen | Do | R8_1–4.jpg | Welcher NPC bist du? |
+| offen | So | K2_1–5.jpg | Patch Notes: Die AIRIS Arcade |
+| offen | Di | 4A_Quiz_ScreenRecording.mp4 | Gamer-Typ-Quiz |
+| offen | Do | 1C_Arcade_Meme.mp4 | Arcade-Memes |
+| offen | So | K4_1–5.jpg | Gaming-Mythen Teil 2 |
+| offen | Di | 3D_FAQ_Chat.mp4 | FAQ als DM-Chat |
+| offen | Do | 2C_Charakter_Meme.mp4 | NPC vs. Main Character (Video) |
+| offen | So | 4B_ThisOrThat_Bunt.mp4 | This or That, 10 Runden |
+| offen | Di | 1B_Arcade_Bunt.mp4 | 4 Mini-Games + Tipps |
+| offen | Do | 3C_Erklaeren_Meme.mp4 | Wo ist der Haken? |
+| offen | So | 2B_Charakter_Bunt.mp4 | Welche Klasse bist du? (Video) |
+| offen | Di | 4C_GamerTypen_Meme.mp4 | Gamer-Typen als Memes |
+| offen | Do | 1D_Arcade_Chat.mp4 | Chat: Score-Battle |
+| offen | So | 3B_FAQ_Bunt.mp4 | FAQ-Karten |
+| offen | Di | 2D_Charakter_Notizen.mp4 | Tier-Liste meiner Looks |
+| offen | Do | 4D_Quiz_Notizen.mp4 | Quiz-Auswertung |
+
+Danach ist der Vorrat leer: neue Clips aus dem Studio (Semih) über Nox' Reel-Schnitt.

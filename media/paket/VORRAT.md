@@ -9,9 +9,9 @@ Netzwerke: Grafiken auf Instagram, Facebook, TikTok (JPG). Videos auf Instagram 
 | Entwurf | So 29.11. | R7_Winter_1–4.jpg | This or That: Winter-Edition |
 | Entwurf | Di 01.12. | 1A_Arcade.mp4 | Arcade, Bots gewinnen |
 | Entwurf | Do 03.12. | B3_NPC.jpg | NPC vs. Main Character |
-| offen | So | K1_1–6.jpg | Welche Klasse bist du? |
-| offen | Di | 2A_Charakter_ScreenRecording.mp4 | Charakter-Editor eskaliert |
-| offen | Do | B1_1.jpg | Game Over? Continue! |
+| Entwurf 29.11. | So 06.12. | K1_1–6.jpg | Welche Klasse bist du? |
+| Entwurf 29.11. | Di 08.12. | 2A_Charakter_ScreenRecording.mp4 | Charakter-Editor eskaliert |
+| Entwurf 29.11. | Do 10.12. | B1_1.jpg | Game Over? Continue! |
 | offen | So | K3_1–5.jpg | This or That: Köln-Edition |
 | offen | Di | 3A_Anmeldung_ScreenRecording.mp4 | Anmeldung in einer Minute |
 | offen | Do | R8_1–4.jpg | Welcher NPC bist du? |

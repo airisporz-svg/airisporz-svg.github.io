@@ -1,17 +1,17 @@
 # AIRIS-Vorrat für Metricool
 
-Aus Content_Paket_KW46-49. Rhythmus: So, Di, Do um 18:30, abwechselnd Grafik und Video. Jeden Sonntag werden die drei nächsten offenen Einträge als Entwurf (draft) in Metricool angelegt; Semih gibt sie frei. Captions: CAPTIONS.md (gleiche Idee) bzw. passend neu schreiben, keine Gesundheitsversprechen, keine Fitnessstudio-Vergleiche, keine Challenges für Kunden.
+Aus Content_Paket_KW46-49. Rhythmus: So, Di, Do um 18:30, abwechselnd Grafik und Video. Jeden Sonntag werden die drei nächsten offenen Einträge direkt in Metricool geplant (seit 30.11. automatisch, ohne Freigabe). Captions: CAPTIONS.md (gleiche Idee) bzw. passend neu schreiben, keine Gesundheitsversprechen, keine Fitnessstudio-Vergleiche, keine Challenges für Kunden.
 
 Netzwerke: Grafiken auf Instagram, Facebook, TikTok (JPG). Videos auf Instagram (Reel), Facebook (Reel), TikTok, YouTube (Short).
 
 | Status | Termin | Datei(en) | Thema |
 |---|---|---|---|
-| Entwurf | So 29.11. | R7_Winter_1–4.jpg | This or That: Winter-Edition |
-| Entwurf | Di 01.12. | 1A_Arcade.mp4 | Arcade, Bots gewinnen |
-| Entwurf | Do 03.12. | B3_NPC.jpg | NPC vs. Main Character |
-| Entwurf 29.11. | So 06.12. | K1_1–6.jpg | Welche Klasse bist du? |
-| Entwurf 29.11. | Di 08.12. | 2A_Charakter_ScreenRecording.mp4 | Charakter-Editor eskaliert |
-| Entwurf 29.11. | Do 10.12. | B1_1.jpg | Game Over? Continue! |
+| verstrichen | So 29.11. | R7_Winter_1–4.jpg | This or That: Winter-Edition |
+| Geplant 30.11. | Di 01.12. | 1A_Arcade.mp4 | Arcade, Bots gewinnen |
+| Geplant 30.11. | Do 03.12. | B3_NPC.jpg | NPC vs. Main Character |
+| Geplant 30.11. | So 06.12. | K1_1–6.jpg | Welche Klasse bist du? |
+| Geplant 30.11. | Di 08.12. | 2A_Charakter_ScreenRecording.mp4 | Charakter-Editor eskaliert |
+| Geplant 30.11. | Do 10.12. | B1_1.jpg | Game Over? Continue! |
 | offen | So | K3_1–5.jpg | This or That: Köln-Edition |
 | offen | Di | 3A_Anmeldung_ScreenRecording.mp4 | Anmeldung in einer Minute |
 | offen | Do | R8_1–4.jpg | Welcher NPC bist du? |

@@ -12,9 +12,9 @@ Netzwerke: Grafiken auf Instagram, Facebook, TikTok (JPG). Videos auf Instagram 
 | Geplant 30.11. | So 06.12. | K1_1–6.jpg | Welche Klasse bist du? |
 | Geplant 30.11. | Di 08.12. | 2A_Charakter_ScreenRecording.mp4 | Charakter-Editor eskaliert |
 | Geplant 30.11. | Do 10.12. | B1_1.jpg | Game Over? Continue! |
-| offen | So | K3_1–5.jpg | This or That: Köln-Edition |
-| offen | Di | 3A_Anmeldung_ScreenRecording.mp4 | Anmeldung in einer Minute |
-| offen | Do | R8_1–4.jpg | Welcher NPC bist du? |
+| Geplant 06.12. | So 13.12. | K3_1–5.jpg | This or That: Köln-Edition |
+| Geplant 06.12. | Di 15.12. | 3A_Anmeldung_ScreenRecording.mp4 | Anmeldung in einer Minute |
+| Geplant 06.12. | Do 17.12. | R8_1–4.jpg | Welcher NPC bist du? |
 | offen | So | K2_1–5.jpg | Patch Notes: Die AIRIS Arcade |
 | offen | Di | 4A_Quiz_ScreenRecording.mp4 | Gamer-Typ-Quiz |
 | offen | Do | 1C_Arcade_Meme.mp4 | Arcade-Memes |

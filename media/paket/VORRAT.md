@@ -15,9 +15,9 @@ Netzwerke: Grafiken auf Instagram, Facebook, TikTok (JPG). Videos auf Instagram 
 | Geplant 06.12. | So 13.12. | K3_1–5.jpg | This or That: Köln-Edition |
 | Geplant 06.12. | Di 15.12. | 3A_Anmeldung_ScreenRecording.mp4 | Anmeldung in einer Minute |
 | Geplant 06.12. | Do 17.12. | R8_1–4.jpg | Welcher NPC bist du? |
-| offen | So | K2_1–5.jpg | Patch Notes: Die AIRIS Arcade |
-| offen | Di | 4A_Quiz_ScreenRecording.mp4 | Gamer-Typ-Quiz |
-| offen | Do | 1C_Arcade_Meme.mp4 | Arcade-Memes |
+| Geplant 13.12. | So 20.12. | K2_1–5.jpg | Patch Notes: Die AIRIS Arcade |
+| Geplant 13.12. | Di 22.12. | 4A_Quiz_ScreenRecording.mp4 | Gamer-Typ-Quiz |
+| Geplant 13.12. | Do 24.12. | 1C_Arcade_Meme.mp4 | Arcade-Memes |
 | offen | So | K4_1–5.jpg | Gaming-Mythen Teil 2 |
 | offen | Di | 3D_FAQ_Chat.mp4 | FAQ als DM-Chat |
 | offen | Do | 2C_Charakter_Meme.mp4 | NPC vs. Main Character (Video) |

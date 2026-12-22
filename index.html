@@ -11,15 +11,42 @@
 <meta property="og:image" content="https://airisporz-svg.github.io/assets/airis-social.jpg">
 <meta property="og:url" content="https://airisporz-svg.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="AIRIS Health Gaming Köln">
+<meta property="og:image:width" content="1640">
+<meta property="og:image:height" content="856">
+<meta property="og:image:alt" content="AIRIS Health Gaming Köln">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://airisporz-svg.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "AIRIS Health Gaming Köln",
+  "description": "Gaming-Station, an der du mit dem ganzen Körper spielst. 4 Wochen gratis testen bei Körperformen Köln-Porz.",
+  "url": "https://airisporz-svg.github.io/",
+  "image": "https://airisporz-svg.github.io/assets/airis-social.jpg",
+  "telephone": "+4922031864763",
+  "email": "porz@kformen.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Zum Alten Paulshof 1–3",
+    "postalCode": "51147",
+    "addressLocality": "Köln",
+    "addressCountry": "DE"
+  }
+}
+</script>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
 /* ---------- tokens: light (default) ---------- */
 :root {
   --bg: #f3f7ec; --bg-grid: rgba(70,110,20,.08); --panel: #ffffff; --panel2: #eef4e3; --line: #d3dfc2; --fg: #12200e; --muted: #56674f;
-  --accent: #93c02f; --accent-strong: #4f8a0b; --on-accent: #0b1406; --accent-shadow: #6c9a1a;
+  --accent: #93c02f; --accent-strong: #437809; --on-accent: #0b1406; --accent-shadow: #6c9a1a;
   --cyan: #00a8e8; --pink: #e8389b; --gold: #e0a100; --orange: #ff5a36; --violet: #7a4dff;
-  --bad: #d93a2b; --ok: #2f8f2f;
+  --bad: #c42f21; --ok: #2f8f2f;
   --glow: 0 0 0 rgba(0,0,0,0); --card-shadow: 0 6px 24px rgba(40,70,10,.10);
   --blob1: rgba(147,192,47,.30); --blob2: rgba(0,168,232,.20); --blob3: rgba(232,56,155,.16);
   --display: "Chakra Petch", "Arial Black", sans-serif; --body: "IBM Plex Sans", -apple-system, Arial, sans-serif; --mono: "JetBrains Mono", Menlo, monospace; --pixel: "Press Start 2P", "JetBrains Mono", monospace;
@@ -55,11 +82,11 @@ body { font-size: 16px; line-height: 1.5; }
 @keyframes shake { 20% { transform: translate(-6px, 2px); } 40% { transform: translate(6px, -2px); } 60% { transform: translate(-4px, 1px); } 80% { transform: translate(3px, 0); } }
 
 /* header */
-header { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; min-height: 40px; }
-.logo { font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: .32em; color: var(--fg); text-decoration: none; }
+header { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; min-height: 44px; }
+.logo { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: .32em; color: var(--fg); text-decoration: none; }
 .logo span { color: var(--accent-strong); }
 .hdr-r { display: flex; gap: 8px; align-items: center; justify-self: end; }
-.icon-btn { height: 36px; min-width: 36px; padding: 0 10px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-family: var(--mono); font-size: 12px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.icon-btn { height: 44px; min-width: 44px; padding: 0 10px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-family: var(--mono); font-size: 12px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
 .icon-btn canvas { width: 26px; height: 26px; image-rendering: pixelated; }
 .xp { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px; font-family: var(--pixel); font-size: 9px; color: var(--accent-strong); }
 .xp .bar { height: 8px; background: var(--panel2); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
@@ -87,7 +114,7 @@ p { margin: 0; color: var(--muted); } strong { color: var(--fg); }
 .btn:disabled { opacity: .4; cursor: not-allowed; box-shadow: none; }
 .btn.alt { background: var(--panel); color: var(--fg); border: 1px solid var(--line); font-size: 14px; min-height: 46px; padding: 10px 12px; box-shadow: none; }
 .btn.plain { font-family: var(--body); font-style: normal; text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 17px; }
-.link { color: var(--muted); font-size: 15px; background: none; border: 0; text-decoration: underline; cursor: pointer; font-family: var(--body); align-self: center; padding: 8px; }
+.link { min-height: 44px; color: var(--muted); font-size: 15px; background: none; border: 0; text-decoration: underline; cursor: pointer; font-family: var(--body); align-self: center; padding: 8px; }
 :focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
 [tabindex="-1"]:focus { outline: none; }
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -112,7 +139,7 @@ p { margin: 0; color: var(--muted); } strong { color: var(--fg); }
 .game .ico { font-size: 26px; line-height: 34px; }
 .game b { font-family: var(--display); font-size: 16px; text-transform: uppercase; } .game small { font-size: 13px; color: var(--muted); }
 .game .tag { position: absolute; top: 10px; right: 10px; font-family: var(--pixel); font-size: 7px; padding: 4px 6px; border-radius: 6px; }
-.game .tag.hot { background: var(--pink); color: #fff; animation: pulse 1.6s ease-in-out infinite; } .game .tag.best { background: var(--panel2); color: var(--gold); border: 1px solid var(--line); }
+.game .tag.hot { background: var(--pink); color: #14060f; animation: pulse 1.6s ease-in-out infinite; } .game .tag.best { background: var(--panel2); color: var(--gold); border: 1px solid var(--line); }
 .game.featured { border: 2px solid var(--pink); }
 @keyframes pulse { 50% { transform: scale(1.08); } }
 .board { display: grid; gap: 6px; }
@@ -174,9 +201,9 @@ canvas#dodge { width: 100%; aspect-ratio: 3/4; border: 1px solid var(--line); bo
 .edstage .nm { font-family: var(--pixel); font-size: 12px; color: #fff; text-shadow: 0 2px 0 rgba(0,0,0,.35); }
 .edstage .cl { font-family: var(--mono); font-size: 12px; color: #fff; opacity: .9; }
 .edstage .tools { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; justify-content: space-between; }
-.edstage .tools button { height: 34px; padding: 0 10px; border-radius: 999px; border: 0; background: rgba(0,0,0,.35); color: #fff; font-family: var(--mono); font-size: 12px; cursor: pointer; }
+.edstage .tools button { height: 44px; padding: 0 10px; border-radius: 999px; border: 0; background: rgba(0,0,0,.35); color: #fff; font-family: var(--mono); font-size: 12px; cursor: pointer; }
 .tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; } .tabs::-webkit-scrollbar { display: none; }
-.tabs button { flex: none; height: 36px; font-family: var(--mono); font-size: 12px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 0 12px; cursor: pointer; }
+.tabs button { flex: none; height: 44px; font-family: var(--mono); font-size: 12px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 0 12px; cursor: pointer; }
 .tabs button[aria-selected="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
 .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(54px, 1fr)); gap: 8px; }
 .sw { aspect-ratio: 1; border-radius: 12px; border: 2px solid var(--line); cursor: pointer; background: var(--panel2); display: grid; place-items: center; transition: transform .12s var(--ease); padding: 0; }
@@ -232,22 +259,22 @@ a.tel { color: var(--fg); font-weight: 600; }
 .fact b { font-family: var(--display); font-size: 17px; color: var(--accent-strong); line-height: 1.2; } .fact span { font-size: 12.5px; color: var(--muted); line-height: 1.3; }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .duo img { width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); display: block; }
 h2.sec { margin: 14px 0 0; font-size: 1.35rem; }
-.faq { display: grid; gap: 8px; } .faq details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
-.faq summary { font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 10px; } .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; font-family: var(--mono); color: var(--accent-strong); } .faq details[open] summary::after { content: "–"; } .faq p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+.faq { display: grid; gap: 8px; } .faq details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; } .faq details[open] { padding-bottom: 12px; }
+.faq summary { font-weight: 600; cursor: pointer; list-style: none; display: flex; align-items: center; min-height: 50px; justify-content: space-between; gap: 10px; } .faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--mono); color: var(--accent-strong); } .faq details[open] summary::after { content: "–"; } .faq p { margin: 0; color: var(--muted); font-size: 15px; }
 .lvl2 { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: center; font-family: var(--pixel); font-size: 9px; color: var(--accent-strong); }
 .lvl2 .bar { height: 8px; background: var(--panel2); border: 1px solid var(--line); border-radius: 99px; overflow: hidden; } .lvl2 .bar i { display: block; height: 100%; width: 50%; background: var(--accent); transition: width .4s var(--ease); }
 .plstep { display: grid; gap: var(--gap); } .consent small { color: var(--muted); }
 .plain .radios label { overflow-wrap: normal; }
 .plain h2 { font-style: normal; text-transform: none; font-family: var(--body); font-weight: 600; font-size: 1.7rem; }
-footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; margin-top: auto; padding-top: 8px; } footer a { color: var(--muted); }
+footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; justify-content: center; margin-top: auto; padding-top: 8px; } footer a { color: var(--muted); display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
 <div class="bgfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
 <canvas id="fx" aria-hidden="true"></canvas>
-<div class="shell" id="shell">
+<main class="shell" id="shell">
   <header>
     <a class="logo" href="#" id="home" aria-label="AIRIS Startseite">AIR<span>I</span>S</a>
     <span></span>
@@ -300,8 +327,8 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
     <h2 id="h-plain">Kostenlosen Test sichern</h2>
     <p>Trag dich ein, wir rufen dich innerhalb von 24 Stunden an. Lieber direkt? <a class="tel" href="tel:+4922031864763">02203 1864763</a></p>
     <div id="pl-1" class="plstep">
-      <div class="field"><label for="p-name">Vorname</label><input type="text" id="p-name" autocomplete="given-name" maxlength="40"></div>
-      <div class="field"><label for="p-tel">Telefonnummer</label><input type="tel" id="p-tel" autocomplete="tel" inputmode="tel"><span class="help">Nur für den Rückruf zur Terminvereinbarung.</span></div>
+      <div class="field"><label for="p-name">Vorname</label><input type="text" id="p-name" aria-describedby="p-err1" autocomplete="given-name" maxlength="40"></div>
+      <div class="field"><label for="p-tel">Telefonnummer</label><input type="tel" id="p-tel" aria-describedby="p-err1" autocomplete="tel" inputmode="tel"><span class="help">Nur für den Rückruf zur Terminvereinbarung.</span></div>
       <div class="field"><span style="font-weight:600">Wie sollen wir uns melden?</span><div class="radios" id="p-kontakt"></div></div>
       <div class="err" id="p-err1" aria-live="polite"></div>
       <button class="btn plain" id="p-next">Weiter</button>
@@ -468,7 +495,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; g
     <span>AIRIS Health Gaming Köln · Spielbar bei Körperformen Köln-Porz</span>
     <a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a>
   </footer>
-</div>
+</main>
 
 <script>
 /* =========================================================================
@@ -814,13 +841,14 @@ const FORM = {
   function radios(id, name, list, key) { $(id).replaceChildren(...list.map((t) => { const l = document.createElement('label'); const i = document.createElement('input'); i.type = 'radio'; i.name = name; i.value = t; i.checked = plain[key] === t; i.addEventListener('change', () => { plain[key] = t; }); l.append(i, document.createTextNode(t)); return l; })); }
   function buildPlain() { radios('p-kontakt', 'pkontakt', ['Anruf', 'WhatsApp'], 'kontakt'); radios('p-zeit', 'pzeit', ['Vormittag', 'Nachmittag', 'Abend', 'Egal'], 'zeit'); plStep(1); }
   function plStep(n) { $('pl-1').hidden = n !== 1; $('pl-2').hidden = n !== 2; $('pl-lvl').textContent = 'Level ' + n + ' / 2'; $('pl-bar').style.width = (n * 50) + '%'; }
+  const markInvalid = (id, bad) => { if (bad) $(id).setAttribute('aria-invalid', 'true'); else $(id).removeAttribute('aria-invalid'); };
   $('p-name').addEventListener('input', () => $('p-name').removeAttribute('aria-invalid'));
   $('p-tel').addEventListener('input', (e) => { e.target.value = fmtTel(e.target.value); e.target.removeAttribute('aria-invalid'); });
   $('p-next').addEventListener('click', () => {
     const n = $('p-name').value.trim(), t = $('p-tel').value.trim(); const errs = [];
-    $('p-name').toggleAttribute('aria-invalid', n.length < 2); $('p-tel').toggleAttribute('aria-invalid', !telOk(t));
+    markInvalid('p-name', n.length < 2); markInvalid('p-tel', !telOk(t));
     if (n.length < 2) errs.push('Bitte gib deinen Vornamen ein.'); if (!telOk(t)) errs.push('Bitte gib eine gültige Telefonnummer ein, z. B. 0170 1234567.');
-    $('p-err1').textContent = errs.join(' '); if (errs.length) return; plStep(2); beep(660, .05);
+    $('p-err1').textContent = errs.join(' '); if (errs.length) { $(n.length < 2 ? 'p-name' : 'p-tel').focus(); return; } plStep(2); beep(660, .05);
   });
   $('p-back').addEventListener('click', () => plStep(1));
   $('p-send').addEventListener('click', async () => {

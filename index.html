@@ -358,7 +358,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
     <div id="pl-2" class="plstep" hidden>
       <div class="field"><span style="font-weight:600">Wann erreichen wir dich am besten?</span><div class="radios" id="p-zeit"></div></div>
       <label class="consent"><input type="checkbox" id="p-beg"><span>Ich bringe jemanden mit <small>(optional)</small></span></label>
-      <div class="hp" aria-hidden="true"><label>Firma <input type="text" id="p-hp" tabindex="-1" autocomplete="off"></label></div>
+      <div class="hp" aria-hidden="true"><label>Bitte leer lassen <input type="text" id="p-hp" tabindex="-1" autocomplete="off"></label></div>
       <label class="consent"><input type="checkbox" id="p-consent"><span>Ich bin einverstanden, dass Körperformen Köln-Porz mich unter dieser Nummer anruft oder per WhatsApp schreibt, um einen kostenlosen AIRIS-Testtermin zu vereinbaren. Ich bin mindestens 18 Jahre alt. Widerruf jederzeit. <a href="datenschutz.html">Datenschutzerklärung</a></span></label>
       <div class="err" id="p-err" aria-live="polite"></div>
       <button class="btn plain" id="p-send">Platz sichern</button>
@@ -370,8 +370,8 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
 
   <section class="screen plain" id="s-thanks" aria-labelledby="h-thanks">
     <div class="kicker" style="text-align:center">Level geschafft</div>
-    <h2 id="h-thanks">Danke, <span id="t-name"></span>! Dein Platz ist reserviert.</h2>
-    <p>Wir rufen dich innerhalb von 24 Stunden an und machen deinen Testtermin aus.</p>
+    <h2 id="h-thanks">Danke, <span id="t-name"></span>! Deine Anmeldung ist abgeschickt.</h2>
+    <p>Wir rufen dich innerhalb von 24 Stunden an und machen deinen Testtermin aus. Nichts gehört? Ruf uns an: <a class="tel" href="tel:+4922031864763">02203 1864763</a></p>
     <ol class="timeline"><li><b>1</b><span>Wir melden uns innerhalb von 24 Stunden.</span></li><li><b>2</b><span>Gemeinsam finden wir einen Termin.</span></li><li><b>3</b><span>Du kommst vorbei und testest die AIRIS 4 Wochen kostenlos.</span></li></ol>
     <div class="card"><p><strong>Körperformen Köln-Porz</strong><br>Zum Alten Paulshof 1–3, 51147 Köln<br>Telefon <a class="tel" href="tel:+4922031864763">02203 1864763</a></p></div>
     <div class="note" id="t-demo" hidden>Demo-Modus: Das Formular ist noch nicht verbunden, es wurde nichts gesendet.</div>
@@ -484,7 +484,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
     <h3 class="sub">Wie sollen wir uns melden?</h3>
     <div class="chips" id="contact" role="group" aria-label="Kontaktweg"></div>
     <div id="src-field"><h3 class="sub" style="margin-bottom:8px">Wie hast du uns gefunden? <small>(optional)</small></h3><div class="chips" id="srcs" role="group" aria-label="Wie gefunden"></div></div>
-    <div class="hp" aria-hidden="true"><label>Firma <input type="text" id="in-hp" tabindex="-1" autocomplete="off"></label></div>
+    <div class="hp" aria-hidden="true"><label>Bitte leer lassen <input type="text" id="in-hp" tabindex="-1" autocomplete="off"></label></div>
     <div class="err" id="err-tel" aria-live="polite"></div>
     <button class="btn glow" id="l3-next">Loot öffnen 🎁</button>
     <button class="link" data-go="lead1">Zurück</button>
@@ -506,7 +506,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
     <div class="kicker" style="text-align:center">Quest angenommen</div>
     <h2 id="h-done" style="text-align:center">Willkommen im Team, <span id="done-name">Player 1</span>!</h2>
     <div class="card-wrap" id="card-wrap"><canvas id="card" width="600" height="840" aria-label="Deine AIRIS-Spielerkarte"></canvas></div>
-    <p style="text-align:center">Wir rufen dich innerhalb von 24 Stunden an. <strong>Zeig deine Spielerkarte im Studio</strong>: Zum Alten Paulshof 1–3, 51147 Köln.</p>
+    <p style="text-align:center">Wir rufen dich innerhalb von 24 Stunden an. Nichts gehört? Ruf uns an: <a class="tel" href="tel:+4922031864763">02203 1864763</a>. <strong>Zeig deine Spielerkarte im Studio</strong>: Zum Alten Paulshof 1–3, 51147 Köln.</p>
     <ol class="timeline"><li><b>1</b><span>Wir melden uns innerhalb von 24 Stunden.</span></li><li><b>2</b><span>Ihr macht zusammen einen Termin aus.</span></li><li><b>3</b><span>Du kommst vorbei und spielst 4 Wochen gratis.</span></li></ol>
     <div class="note" id="demo-note" hidden>Demo-Modus: Das Formular ist noch nicht verbunden, es wurde nichts gesendet.</div>
     <div class="row2" id="card-btns"><button class="btn alt" id="card-dl">⬇ Karte speichern</button><button class="btn alt" id="card-share">Teilen</button></div>
@@ -843,12 +843,12 @@ const FORM = {
   }
   $('consent').addEventListener('change', (e) => { $('save').disabled = !e.target.checked; if (e.target.checked) beep(880, .05); });
   async function submit(data) {
-    if (data.hp) return { demo: !FORM.action }; // Spam-Schutz: Bots füllen das versteckte Feld aus
+    if (data.hp) data.weg += ' (Spam-Verdacht)'; // Versteckte Felder füllt auch der Browser aus: markieren, nicht verwerfen
     delete data.hp; data.quelle = autoSrc || data.quelle || '–';
     if (!FORM.action) return { demo: true };
     const fd = new FormData(); const f = FORM.fields; const put = (k, v) => { if (f[k]) fd.append(f[k], v || '–'); };
     Object.entries(data).forEach(([k, v]) => put(k, v)); put('einwilligung', 'Ja, erteilt am ' + new Date().toLocaleString('de-DE') + ' (' + data.weg + ')');
-    await fetch(FORM.action, { method: 'POST', mode: 'no-cors', body: fd }); return { demo: false };
+    await fetch(FORM.action, { method: 'POST', mode: 'no-cors', body: fd, signal: AbortSignal.timeout(20000) }); return { demo: false };
   }
   $('save').addEventListener('click', async () => {
     if (!$('consent').checked) return; $('save').disabled = true; $('save').textContent = 'Speichere…';

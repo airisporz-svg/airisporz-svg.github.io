@@ -2,7 +2,9 @@
 
 Aus Content_Paket_KW46-49. Rhythmus: So, Di, Do um 18:30, abwechselnd Grafik und Video. Jeden Sonntag werden die drei nächsten offenen Einträge direkt in Metricool geplant (seit 30.11. automatisch, ohne Freigabe). Captions: CAPTIONS.md (gleiche Idee) bzw. passend neu schreiben, keine Gesundheitsversprechen, keine Fitnessstudio-Vergleiche, keine Challenges für Kunden.
 
-Netzwerke: Grafiken auf Instagram, Facebook, TikTok (JPG). Videos auf Instagram (Reel), Facebook (Reel), TikTok, YouTube (Short).
+Ab Januar 2027 höchstens 20 veröffentlichte Posts im Monat (Metricool-Gratistarif, jedes Netzwerk zählt einzeln): TikTok an jedem Posttag, Instagram nur Reels, bis das Kontingent voll ist. Facebook und YouTube pausieren. „offen (zuerst)“ kommt vor den übrigen offenen Einträgen.
+
+Bis Dezember 2026: Grafiken auf Instagram, Facebook, TikTok (JPG). Videos auf Instagram (Reel), Facebook (Reel), TikTok, YouTube (Short).
 
 | Status | Termin | Datei(en) | Thema |
 |---|---|---|---|
@@ -13,10 +15,10 @@ Netzwerke: Grafiken auf Instagram, Facebook, TikTok (JPG). Videos auf Instagram 
 | Geplant 30.11. | Di 08.12. | 2A_Charakter_ScreenRecording.mp4 | Charakter-Editor eskaliert |
 | Geplant 30.11. | Do 10.12. | B1_1.jpg | Game Over? Continue! |
 | Geplant 06.12. | So 13.12. | K3_1–5.jpg | This or That: Köln-Edition |
-| Geplant 06.12. | Di 15.12. | 3A_Anmeldung_ScreenRecording.mp4 | Anmeldung in einer Minute |
-| Geplant 06.12. | Do 17.12. | R8_1–4.jpg | Welcher NPC bist du? |
-| Geplant 13.12. | So 20.12. | K2_1–5.jpg | Patch Notes: Die AIRIS Arcade |
-| Geplant 13.12. | Di 22.12. | 4A_Quiz_ScreenRecording.mp4 | Gamer-Typ-Quiz |
+| offen (zuerst) | Di 15.12. gescheitert | 3A_Anmeldung_ScreenRecording.mp4 | Anmeldung in einer Minute |
+| offen (zuerst) | Do 17.12. gescheitert | R8_1–4.jpg | Welcher NPC bist du? |
+| offen (zuerst) | So 20.12. gescheitert | K2_1–5.jpg | Patch Notes: Die AIRIS Arcade |
+| offen (zuerst) | Di 22.12. gescheitert | 4A_Quiz_ScreenRecording.mp4 | Gamer-Typ-Quiz |
 | Geplant 13.12. | Do 24.12. | 1C_Arcade_Meme.mp4 | Arcade-Memes |
 | offen | So | K4_1–5.jpg | Gaming-Mythen Teil 2 |
 | offen | Di | 3D_FAQ_Chat.mp4 | FAQ als DM-Chat |

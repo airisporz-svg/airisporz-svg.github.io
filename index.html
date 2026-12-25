@@ -236,6 +236,7 @@ input[aria-invalid="true"] { border-color: var(--bad); }
 .timeline li span { padding-top: 5px; }
 a.tel { color: var(--fg); font-weight: 600; }
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; } .steps i { height: 6px; border-radius: 3px; background: var(--panel2); } .steps i.on { background: var(--accent); }
+.stepnr { font-size: 14px; font-weight: 600; color: var(--accent-strong); margin-bottom: -4px; }
 .ask { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; } .ask canvas { width: 64px; height: 64px; image-rendering: pixelated; }
 .summary { display: grid; gap: 4px; }
 .summary .sr { display: grid; grid-template-columns: 7rem 1fr auto; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
@@ -248,7 +249,7 @@ a.tel { color: var(--fg); font-weight: 600; }
 .card-wrap { display: grid; place-items: center; } .card-wrap canvas { width: min(100%, 300px); height: auto; border-radius: 18px; box-shadow: var(--card-shadow), var(--glow); animation: flip .9s var(--ease); }
 @keyframes flip { from { transform: perspective(800px) rotateY(90deg); } to { transform: perspective(800px) rotateY(0); } }
 .note { font-size: 13px; color: var(--gold); border: 1px dashed var(--gold); border-radius: 10px; padding: 8px 10px; }
-.toast { position: fixed; left: 50%; top: 16%; z-index: 45; font-family: var(--pixel); font-size: 13px; color: #111; background: var(--gold); padding: 12px 18px; border-radius: 10px; pointer-events: none; animation: toast 1.6s var(--ease) forwards; white-space: nowrap; }
+.toast { position: fixed; left: 50%; top: 16%; transform: translateX(-50%); z-index: 45; font-family: var(--pixel); font-size: 13px; color: #111; background: var(--gold); padding: 12px 18px; border-radius: 10px; pointer-events: none; animation: toast 1.6s var(--ease) forwards; white-space: nowrap; }
 @keyframes toast { 0% { opacity: 0; transform: translate(-50%, 20px) scale(.6); } 15%, 75% { opacity: 1; transform: translate(-50%, 0) scale(1); } 100% { opacity: 0; transform: translate(-50%, -20px); } }
 
 /* serious mode */
@@ -262,7 +263,7 @@ h2.sec { margin: 14px 0 0; font-size: 1.35rem; }
 .faq { display: grid; gap: 8px; } .faq details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; } .faq details[open] { padding-bottom: 12px; }
 .faq summary { font-weight: 600; cursor: pointer; list-style: none; display: flex; align-items: center; min-height: 50px; justify-content: space-between; gap: 10px; } .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; font-family: var(--mono); color: var(--accent-strong); } .faq details[open] summary::after { content: "–"; } .faq p { margin: 0; color: var(--muted); font-size: 15px; }
-.lvl2 { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: center; font-family: var(--pixel); font-size: 9px; color: var(--accent-strong); }
+.lvl2 { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: center; font-size: 14px; font-weight: 600; color: var(--accent-strong); }
 .lvl2 .bar { height: 8px; background: var(--panel2); border: 1px solid var(--line); border-radius: 99px; overflow: hidden; } .lvl2 .bar i { display: block; height: 100%; width: 50%; background: var(--accent); transition: width .4s var(--ease); }
 .plstep { display: grid; gap: var(--gap); } .consent small { color: var(--muted); }
 .plain .radios label { overflow-wrap: normal; }
@@ -345,7 +346,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
 
   <!-- ========== PLAIN (serious) FORM ========== -->
   <section class="screen plain" id="s-plain" aria-labelledby="h-plain">
-    <div class="lvl2" aria-hidden="true"><span id="pl-lvl">Level 1 / 2</span><div class="bar"><i id="pl-bar"></i></div></div>
+    <div class="lvl2"><span id="pl-lvl">Schritt 1 von 2</span><div class="bar"><i id="pl-bar"></i></div></div>
     <h2 id="h-plain">Kostenlosen Test sichern</h2>
     <p>Trag dich ein, wir rufen dich innerhalb von 24 Stunden an. Lieber direkt? <a class="tel" href="tel:+4922031864763">02203 1864763</a></p>
     <div id="pl-1" class="plstep">
@@ -371,8 +372,8 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
   <section class="screen plain" id="s-thanks" aria-labelledby="h-thanks">
     <div class="kicker" style="text-align:center">Level geschafft</div>
     <h2 id="h-thanks">Danke, <span id="t-name"></span>! Deine Anmeldung ist abgeschickt.</h2>
-    <p>Wir rufen dich innerhalb von 24 Stunden an und machen deinen Testtermin aus. Nichts gehört? Ruf uns an: <a class="tel" href="tel:+4922031864763">02203 1864763</a></p>
-    <ol class="timeline"><li><b>1</b><span>Wir melden uns innerhalb von 24 Stunden.</span></li><li><b>2</b><span>Gemeinsam finden wir einen Termin.</span></li><li><b>3</b><span>Du kommst vorbei und testest die AIRIS 4 Wochen kostenlos.</span></li></ol>
+    <ol class="timeline"><li><b>1</b><span>Wir melden uns innerhalb von 24 Stunden <span id="t-weg"></span>.</span></li><li><b>2</b><span>Gemeinsam finden wir einen Termin.</span></li><li><b>3</b><span>Du kommst vorbei und testest die AIRIS 4 Wochen kostenlos.</span></li></ol>
+    <p>Nummer vertippt oder nichts gehört? Ruf uns an: <a class="tel" href="tel:+4922031864763">02203 1864763</a></p>
     <div class="card"><p><strong>Körperformen Köln-Porz</strong><br>Zum Alten Paulshof 1–3, 51147 Köln<br>Telefon <a class="tel" href="tel:+4922031864763">02203 1864763</a></p></div>
     <div class="note" id="t-demo" hidden>Demo-Modus: Das Formular ist noch nicht verbunden, es wurde nichts gesendet.</div>
     <button class="link" data-go="start">Zur Startseite</button>
@@ -457,6 +458,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
 
   <!-- ========== LEAD (game path) ========== -->
   <section class="screen" id="s-lead1" aria-labelledby="h-lead1">
+    <div class="stepnr">Schritt 1 von 3</div>
     <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
     <div class="ask"><canvas id="l1-av" width="16" height="16" aria-hidden="true"></canvas><div class="bubble" id="l1-say">Wann bist du am liebsten online?</div></div>
     <h2 id="h-lead1">Dein Zeitfenster</h2>
@@ -477,6 +479,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
     <button class="link" data-go="lead1">Zurück</button>
   </section>
   <section class="screen" id="s-lead3" aria-labelledby="h-lead3">
+    <div class="stepnr">Schritt 2 von 3</div>
     <div class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
     <div class="ask"><canvas id="l3-av" width="16" height="16" aria-hidden="true"></canvas><div class="bubble">Unter welcher Nummer dürfen wir dich anrufen?</div></div>
     <h2 id="h-lead3">Dein Multiplayer-Code</h2>
@@ -490,6 +493,7 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
     <button class="link" data-go="lead1">Zurück</button>
   </section>
   <section class="screen" id="s-lead4" aria-labelledby="h-lead4">
+    <div class="stepnr">Schritt 3 von 3</div>
     <div class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
     <div class="ask"><canvas id="l4-av" width="16" height="16" aria-hidden="true"></canvas><div class="bubble">Loot gefunden: <strong>4 Wochen AIRIS gratis!</strong> Kurz checken und speichern.</div></div>
     <h2 id="h-lead4">Spielstand speichern?</h2>
@@ -506,8 +510,8 @@ footer { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; a
     <div class="kicker" style="text-align:center">Quest angenommen</div>
     <h2 id="h-done" style="text-align:center">Willkommen im Team, <span id="done-name">Player 1</span>!</h2>
     <div class="card-wrap" id="card-wrap"><canvas id="card" width="600" height="840" aria-label="Deine AIRIS-Spielerkarte"></canvas></div>
-    <p style="text-align:center">Wir rufen dich innerhalb von 24 Stunden an. Nichts gehört? Ruf uns an: <a class="tel" href="tel:+4922031864763">02203 1864763</a>. <strong>Zeig deine Spielerkarte im Studio</strong>: Zum Alten Paulshof 1–3, 51147 Köln.</p>
-    <ol class="timeline"><li><b>1</b><span>Wir melden uns innerhalb von 24 Stunden.</span></li><li><b>2</b><span>Ihr macht zusammen einen Termin aus.</span></li><li><b>3</b><span>Du kommst vorbei und spielst 4 Wochen gratis.</span></li></ol>
+    <ol class="timeline"><li><b>1</b><span>Wir melden uns innerhalb von 24 Stunden <span id="done-weg"></span>.</span></li><li><b>2</b><span>Ihr macht zusammen einen Termin aus.</span></li><li><b>3</b><span>Du kommst vorbei, zeigst deine Spielerkarte und spielst 4 Wochen gratis: Zum Alten Paulshof 1–3, 51147 Köln.</span></li></ol>
+    <p style="text-align:center">Nummer vertippt oder nichts gehört? Ruf uns an: <a class="tel" href="tel:+4922031864763">02203 1864763</a></p>
     <div class="note" id="demo-note" hidden>Demo-Modus: Das Formular ist noch nicht verbunden, es wurde nichts gesendet.</div>
     <div class="row2" id="card-btns"><button class="btn alt" id="card-dl">⬇ Karte speichern</button><button class="btn alt" id="card-share">Teilen</button></div>
     <button class="btn" data-go="menu">Weiterspielen</button>
@@ -850,11 +854,12 @@ const FORM = {
     Object.entries(data).forEach(([k, v]) => put(k, v)); put('einwilligung', 'Ja, erteilt am ' + new Date().toLocaleString('de-DE') + ' (' + data.weg + ')');
     await fetch(FORM.action, { method: 'POST', mode: 'no-cors', body: fd, signal: AbortSignal.timeout(20000) }); return { demo: false };
   }
+  const kontaktweg = (weg, tel) => (weg === 'WhatsApp' ? 'per WhatsApp an ' : weg === 'Egal' ? 'unter ' : 'per Anruf unter ') + tel;
   $('save').addEventListener('click', async () => {
     if (!$('consent').checked) return; $('save').disabled = true; $('save').textContent = 'Speichere…';
     try { const r = await submit({ vorname: player.name, telefon: player.tel, wunschzeit: player.zeit, begleitung: player.begleitung, klasse: player.klasse, spiel: player.spiel || '–', score: player.score || '–', weg: 'AIRIS Arcade', wunschtage: player.tage, kontaktweg: player.kontakt, altersgruppe: player.alter || '–', quelle: player.quelle, hp: $('in-hp').value }); $('demo-note').hidden = !r.demo; }
     catch (e) { $('err-save').textContent = 'Speichern hat nicht geklappt. Bitte prüf deine Verbindung oder ruf uns an: 02203 1864763.'; $('save').disabled = false; $('save').textContent = 'Spielstand speichern & anmelden'; return; }
-    store.set('saved', true); player.tel = ''; $('in-tel').value = ''; $('done-name').textContent = player.name; $('save').textContent = 'Spielstand speichern & anmelden';
+    store.set('saved', true); $('done-weg').textContent = kontaktweg(player.kontakt, player.tel); player.tel = ''; $('in-tel').value = ''; $('done-name').textContent = player.name; $('save').textContent = 'Spielstand speichern & anmelden';
     addXP(500); drawCard(); show('done'); setTimeout(() => { confetti(); jingle([523, 659, 784, 1047, 1319], 120); vibe([40, 60, 40, 60, 120]); }, 300);
   });
 
@@ -862,7 +867,7 @@ const FORM = {
   const plain = { zeit: '', beg: '', tage: '', kontakt: 'Anruf', alter: '', src: '' };
   function radios(id, name, list, key) { $(id).replaceChildren(...list.map((t) => { const l = document.createElement('label'); const i = document.createElement('input'); i.type = 'radio'; i.name = name; i.value = t; i.checked = plain[key] === t; i.addEventListener('change', () => { plain[key] = t; }); l.append(i, document.createTextNode(t)); return l; })); }
   function buildPlain() { radios('p-kontakt', 'pkontakt', ['Anruf', 'WhatsApp'], 'kontakt'); radios('p-zeit', 'pzeit', ['Vormittag', 'Nachmittag', 'Abend', 'Egal'], 'zeit'); plStep(1); }
-  function plStep(n) { $('pl-1').hidden = n !== 1; $('pl-2').hidden = n !== 2; $('pl-lvl').textContent = 'Level ' + n + ' / 2'; $('pl-bar').style.width = (n * 50) + '%'; }
+  function plStep(n) { $('pl-1').hidden = n !== 1; $('pl-2').hidden = n !== 2; $('pl-lvl').textContent = 'Schritt ' + n + ' von 2'; $('pl-bar').style.width = (n * 50) + '%'; }
   const markInvalid = (id, bad) => { if (bad) $(id).setAttribute('aria-invalid', 'true'); else $(id).removeAttribute('aria-invalid'); };
   $('p-name').addEventListener('input', () => $('p-name').removeAttribute('aria-invalid'));
   $('p-tel').addEventListener('input', (e) => { e.target.value = fmtTel(e.target.value); e.target.removeAttribute('aria-invalid'); });
@@ -881,7 +886,7 @@ const FORM = {
     try { const r = await submit({ vorname: n, telefon: t, wunschzeit: plain.zeit, begleitung: $('p-beg').checked ? 'Mit Begleitung' : 'Allein', klasse: '–', spiel: '–', score: '–', weg: 'Einfaches Formular', wunschtage: '–', kontaktweg: plain.kontakt, altersgruppe: '–', quelle: '', hp: $('p-hp').value }); $('t-demo').hidden = !r.demo; }
     catch (e) { $('p-err').textContent = 'Das Senden hat nicht geklappt. Ruf uns gern an: 02203 1864763.'; $('p-send').disabled = false; $('p-send').textContent = 'Platz sichern'; return; }
     $('p-send').textContent = 'Platz sichern'; $('p-send').disabled = false; $('p-name').value = ''; $('p-tel').value = ''; $('p-consent').checked = false; $('p-beg').checked = false;
-    $('t-name').textContent = n; show('thanks'); setTimeout(() => { try { confetti(); jingle([523, 659, 784, 1047], 110); } catch (e) {} }, 250);
+    $('t-name').textContent = n; $('t-weg').textContent = kontaktweg(plain.kontakt, t); show('thanks'); setTimeout(() => { try { confetti(); jingle([523, 659, 784, 1047], 110); } catch (e) {} }, 250);
   });
 
   /* ===================== PLAYER CARD ===================== */
